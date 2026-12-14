@@ -30,7 +30,7 @@ jobs:
       # - run: |
       #     go vet .
       - name: Generate build files
-        uses: adamruzicka/go-cross-build@1.25-alpine3.23
+        uses: adamruzicka/go-cross-build@1.26-alpine3.24
         with:
             platforms: 'linux/amd64'
             package: '.'
