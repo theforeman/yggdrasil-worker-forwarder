@@ -14,6 +14,7 @@ downstream_package_name: yggdrasil-worker-forwarder
 actions:
   post-upstream-clone:
     - "wget https://raw.githubusercontent.com/theforeman/foreman-packaging/rpm/develop/packages/plugins/yggdrasil-worker-forwarder/yggdrasil-worker-forwarder.spec -O yggdrasil-worker-forwarder.spec"
+    - "wget https://raw.githubusercontent.com/theforeman/foreman-packaging/rpm/develop/packages/plugins/yggdrasil-worker-forwarder/yggdrasil-worker-forwarder.sysusers -O yggdrasil-worker-forwarder.sysusers"
   get-current-version: "awk '/VERSION :=/ { print $3 }' Makefile"
   create-archive: make distribution-tarball
 
